@@ -17,6 +17,7 @@
         "build-files": "Build Files",
         "config": "Config",
         "cron": "Cron",
+        "db": "Database",
         "custom-plugin": "Custom",
         "domains": "Domains",
         "env": "Environment",

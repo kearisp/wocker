@@ -15,6 +15,7 @@
         "build-files": "Файли збірки",
         "config": "Конфігурація",
         "custom-plugin": "Створення",
+        "db": "Database",
         "domains": "Домени",
         "env": "Environment",
         "get-started": "Початок",
