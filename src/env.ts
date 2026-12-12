@@ -33,6 +33,8 @@ export const Router = createRouter({
     "docs.plugin": "/docs/plugins",
     "docs.plugin.proxy": "/docs/plugins/proxy",
     "docs.plugin.cron": "/docs/plugins/cron",
+    "docs.plugin.db": "/docs/plugins/db",
+    "docs.plugin.kb": "/docs/plugins/kb",
     "docs.plugin.mariadb": "/docs/plugins/mariadb",
     "docs.plugin.mongodb": "/docs/plugins/mongodb",
     "docs.plugin.pgsql": "/docs/plugins/pgsql",
@@ -148,6 +150,15 @@ export const MENU: MenuItem[] = [
             {
                 label: "menu.cron",
                 to: Router.url("docs.plugin.cron")
+            },
+            {
+                label: "menu.db",
+                to: Router.url("docs.plugin.db")
+            },
+            {
+                label: "menu.kb",
+                new: isNewByDate("2026-12-10"),
+                to: Router.url("docs.plugin.kb")
             },
             {
                 label: "menu.mariadb",
