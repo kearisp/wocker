@@ -162,24 +162,27 @@ export const MENU: MenuItem[] = [
             },
             {
                 label: "menu.mariadb",
+                deprecated: true,
                 to: Router.url("docs.plugin.mariadb")
             },
             {
                 label: "menu.mongodb",
-                to: Router.url("docs.plugin.mongodb"),
-                new: isNewByDate("2024-12-15")
+                deprecated: true,
+                to: Router.url("docs.plugin.mongodb")
             },
             {
                 label: "menu.pgsql",
+                deprecated: true,
                 to: Router.url("docs.plugin.pgsql")
             },
             {
                 label: "menu.redis",
+                deprecated: true,
                 to: Router.url("docs.plugin.redis")
             },
             {
                 label: "menu.memcached",
-                new: isNewByDate("2025-01-03"),
+                deprecated: true,
                 to: Router.url("docs.plugin.memcached")
             },
             {

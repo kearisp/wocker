@@ -1,5 +1,17 @@
 # PostgreSQL Plugin
 
+> ⚠ **Plugin is deprecated**
+>
+> It is replaced by the [Database plugin](/docs/plugins/db) (provider `pgsql`). It still works, but it gets no new features or fixes. To migrate:
+>
+> ```shell
+> ws plugin:install db
+> ws db:migrate --provider pgsql
+> ws plugin:remove pgsql
+> ```
+>
+> The migration copies only the configs: the containers and the data stay where they are and are shared with the new plugin. After it, don't run `ws pgsql:destroy`: it removes the data the migrated instance uses. See [Notes](/docs/plugins/db) on the Database plugin page for the details.
+
 ## Commands
 
 ```shell
